@@ -1,0 +1,11 @@
+motds:
+  title: "§lDragon§f§lCraft"
+  lists:
+    - "§bSteve §ccaiu na lava §6tentando nadar... §cde novo!"
+    - "§4Herobrine §7roubou o servidor §8(§4de novo§8)"
+    - "§6O servidor pegou fogo... §cmas tá tudo bem §7(§8acho§7)"
+    - "§eUm aldeão §aabriu um banco... §e e fugiu com as §2esmeraldas!"
+    - "§2Zumbi §7tentou entrar... §8mas esqueceu a senha"
+    - "§5Enderman §7roubou o §dtítulo §7e foi embora"
+    - "§8Servidor §bdormiu§7, tente acordá-lo §emais tarde!"
+  time: 10 
